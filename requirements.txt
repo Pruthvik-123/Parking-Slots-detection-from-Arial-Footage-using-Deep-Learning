@@ -1,0 +1,10 @@
+numpy
+pandas
+torch
+torchvision
+matplotlib
+opencv-python
+jupyter
+pycocotools # For COCO dataset loading and evaluation
+tqdm # For progress bars
+Pillow # For image processing
